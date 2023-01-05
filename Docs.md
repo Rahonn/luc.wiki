@@ -24,3 +24,10 @@ SET myvar = Hello World!
 ```
 Use the `SET` command by `SET [varname] = [value]` replace `[varname]` with the name of the var you want to make and replace `[value]` with the value you want to set the var to.
 
+# Input Command
+The `INPUT [varname]` is used to get input from a user in the console and store the result in a new var called `[varname]`
+```
+INPUT myvar
+```
+Use the `INPUT` command by `INPUT [varname]` replace `[varname]` with the name of the var you want to save the output to.
+
