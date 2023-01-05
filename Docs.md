@@ -1,9 +1,10 @@
-# Printing
+# Code
+## Printing
 There are 2 ways to print data in LUC.
 Use `PRINT` to print text to the console.
 Use `PRINTVAR` to print a var to the console.
 
-## Print Command
+### Print Command
 The `PRINT` command is used to print some text to the console. EG:
 ```
 PRINT Hello World!
@@ -16,7 +17,7 @@ PRINTVAR myvar
 ```
 Use the `PRINTVAR` command by `PRINTVAR [varname]` replace `[varname]` with the name of the var you want to print the value of.
 
-# Set Command
+## Set Command
 The `SET [varname] = [value]` is used to set or change the value of a var.
 If the var you are trying to change is not set it will make a new one wit the name and value of the options
 ```
@@ -31,7 +32,7 @@ INPUT myvar
 ```
 Use the `INPUT` command by `INPUT [varname]` replace `[varname]` with the name of the var you want to save the output to.
 
-# Math Command
+## Math Command
 The math command is used to do math and save it to a var.
 The math command can add, subtract, multiply, divide, power of and generate random numbers.
 ```
@@ -63,18 +64,43 @@ MATH myvar RAND @ @
 ```
 This code will get a random number with no set range and store it into a new a var called myvar.
 
-# Delay Command
+## Delay Command
 The command is used to delay the execution of your code of a time frame of seconds.
 ```
 DELAY 5
 ```
 This code will delay the execution of your code for 5 seconds.
 
-# Comments
+## Comments
 Add `#` to the start of any line to make it a comment
 
-# Compline
+## Compline
 Add `!` to the start of any line to make a compline.
 Compline lines will be added to the main function of the output lang when compiling.
+
+# Shell Command Options
+## Interpret
+Use it to run your code EG:
+```
+./luc -i main.luc
+```
+## Compile
+Use it to compile your code EG:
+```
+./luc -c main.luc python
+```
+This will make a output.py file with the compiled code in it.
+As Python code.
+```
+./luc -c main.luc c
+```
+This will make a output.c file with the compiled code in it.
+As C code.
+```
+./luc -c main.luc c++
+```
+This will make a output.cpp file with the compiled code in it.
+As C++ code.
+
 
 
