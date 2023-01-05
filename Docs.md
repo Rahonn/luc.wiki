@@ -102,5 +102,25 @@ As C code.
 This will make a output.cpp file with the compiled code in it.
 As C++ code.
 
+## Debug
+Use to run and compile your code
+```
+./luc -d main.luc
+```
 
+## Playground
+A place where you can type code and run it
+```
+./luc -p
+```
 
+## Help
+To get help
+```
+./luc --help
+```
+## Version
+To get the current version of luc
+```
+./luc --version
+```
