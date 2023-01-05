@@ -1,4 +1,3 @@
-# Getting Started
 Download the repo and use pyinstaller to compile it with this code
 ```
 pyinstaller src/main.py
