@@ -31,3 +31,10 @@ INPUT myvar
 ```
 Use the `INPUT` command by `INPUT [varname]` replace `[varname]` with the name of the var you want to save the output to.
 
+# Math Command
+The math command is used to do math and save it to a var.
+The math command can add, subtract, multiply, divide, power of and generate random numbers.
+```
+MATH myvar + 1 2
+```
+This code will add 1 and 2 and store the result into a new var called myvar.
