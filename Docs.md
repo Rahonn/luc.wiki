@@ -54,3 +54,11 @@ This code will divide 1 and 2 and store the result into a new var called myvar.
 MATH myvar ** 1 2
 ```
 This code will get the result of 1 to the power of 2 and store the result into a new var called myvar.
+```
+MATH myvar RAND 1 100
+```
+This code will get a random number from 1 to 100 and store it into a new var called myvar.
+```
+MATH myvar RAND @ @
+```
+This code will get a random number with no set range and store it into a new a var called myvar.
