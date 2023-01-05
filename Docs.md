@@ -62,3 +62,19 @@ This code will get a random number from 1 to 100 and store it into a new var cal
 MATH myvar RAND @ @
 ```
 This code will get a random number with no set range and store it into a new a var called myvar.
+
+# Delay Command
+The command is used to delay the execution of your code of a time frame of seconds.
+```
+DELAY 5
+```
+This code will delay the execution of your code for 5 seconds.
+
+# Comments
+Add `#` to the start of any line to make it a comment
+
+# Compline
+Add `!` to the start of any line to make a compline.
+Compline lines will be added to the main function of the output lang when compiling.
+
+
