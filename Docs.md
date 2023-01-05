@@ -10,7 +10,7 @@ The `PRINT` command is used to print some text to the console. EG:
 PRINT Hello World!
 ```
 Use the `PRINT` command by `PRINT [text]` replace `[text]` with the message you want to print to the console.
-## Print Var Command
+### Print Var Command
 The `PRINTVAR` command is used to print the value of a var text to the console. EG:
 ```
 PRINTVAR myvar
