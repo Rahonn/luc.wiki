@@ -38,3 +38,19 @@ The math command can add, subtract, multiply, divide, power of and generate rand
 MATH myvar + 1 2
 ```
 This code will add 1 and 2 and store the result into a new var called myvar.
+```
+MATH myvar - 1 2
+```
+This code will subtract 1 and 2 and store the result into a new var called myvar.
+```
+MATH myvar * 1 2
+```
+This code will multiply 1 and 2 and store the result into a new var called myvar.
+```
+MATH myvar / 1 2
+```
+This code will divide 1 and 2 and store the result into a new var called myvar.
+```
+MATH myvar / 1 2
+```
+This code will get the result of 1 to the power of 2 and store the result into a new var called myvar.
