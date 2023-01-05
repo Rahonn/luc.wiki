@@ -51,6 +51,6 @@ MATH myvar / 1 2
 ```
 This code will divide 1 and 2 and store the result into a new var called myvar.
 ```
-MATH myvar / 1 2
+MATH myvar ** 1 2
 ```
 This code will get the result of 1 to the power of 2 and store the result into a new var called myvar.
