@@ -92,6 +92,7 @@ The if command is very similar to a ternary operator in other languages.
 Replace `[outputvarname]` with the name of the output var.
 Replace `[arg1]` with the start arg1 if the arg is a string put a `!` at the start and end of it and if the arg is a var put a `$` at the start of it
 Replace `[arg2]` with the start arg1 if the arg is a string put a `!` at the start and end of it and if the arg is a var put a `$` at the start of it
+Replace `[op]` with the operator you want to use. You can use `< > == != <= >=`
 Replace `[outputiftrue]` with the output you want to be put in to `[outputvarname]` if the result is true. Keep the `:` it is very important!
 Replace `[outputiffalse]` with the output you want to be put in to `[outputvarname]` if the result is false. Keep the `:` it is very important!
 
