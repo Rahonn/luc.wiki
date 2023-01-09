@@ -78,6 +78,23 @@ Add `#` to the start of any line to make it a comment
 Add `!` to the start of any line to make a compline.
 Compline lines will be added to the main function of the output lang when compiling.
 
+## If
+Here is a example of the if command
+```
+IF output $myvar == !Hello World! :If true:If false:
+```
+Here is a empty example
+```
+IF [outputvarname] [arg1] [op] [arg2] :[outputiftrue]:[outputiffalse]:
+```
+The if command is very similar to a ternary operator in other languages.
+
+Replace `[outputvarname]` with the name of the output var.
+Replace `[arg1]` with the start arg1 if the arg is a string put a `!` at the start and end of it and if the arg is a var put a `$` at the start of it
+Replace `[arg2]` with the start arg1 if the arg is a string put a `!` at the start and end of it and if the arg is a var put a `$` at the start of it
+Replace `[outputiftrue]` with the output you want to be put in to `[outputvarname]` if the result is true. Keep the `:` it is very important!
+Replace `[outputiffalse]` with the output you want to be put in to `[outputvarname]` if the result is false. Keep the `:` it is very important!
+
 # Shell Command Options
 ## Interpret
 Use it to run your code EG:
