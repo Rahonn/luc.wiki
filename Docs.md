@@ -136,6 +136,11 @@ As C code.
 ```
 This will make a output.cpp file with the compiled code in it.
 As C++ code.
+```
+./luc -c main.luc ruby
+```
+This will make a output.rb file with the compiled code in it.
+As Ruby code.
 
 ## Debug
 Use to run and compile your code
