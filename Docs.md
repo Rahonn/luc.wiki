@@ -152,6 +152,12 @@ If you have a file called `myfile.luc` in a folder called `myfolder` you can imp
 ```
 IMPORT myfolder/myfile.luc
 ```
+## Pass
+This command does not do anything!
+```
+PASS
+```
+
 
 # Shell Command Options
 ## Interpret
