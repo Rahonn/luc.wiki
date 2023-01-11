@@ -90,11 +90,17 @@ IF [outputvarname] [arg1] [op] [arg2] :[outputiftrue]:[outputiffalse]:
 The if command is very similar to a ternary operator in other languages.
 
 Replace `[outputvarname]` with the name of the output var.
+
 Replace `[arg1]` with the start arg1 if the arg is a string put a `!` at the start and end of it and if the arg is a var put a `$` at the start of it
+
 Replace `[arg2]` with the start arg1 if the arg is a string put a `!` at the start and end of it and if the arg is a var put a `$` at the start of it
+
 Replace `[op]` with the operator you want to use. You can use `< > == != <= >=`
+
 Replace `[outputiftrue]` with the output you want to be put in to `[outputvarname]` if the result is true. Keep the `:` it is very important!
+
 Replace `[outputiffalse]` with the output you want to be put in to `[outputvarname]` if the result is false. Keep the `:` it is very important!
+
 
 ## Run If
 Here is a example of the run if command
@@ -108,10 +114,44 @@ RUNIF [arg1] [op] [arg2] |[outcmdputiftrue]|[outcmdputiffalse]|
 The run if command is very similar to a if statement in other languages.
 
 Replace `[arg1]` with the start arg1 if the arg is a string put a `!` at the start and end of it and if the arg is a var put a `$` at the start of it
+
 Replace `[arg2]` with the start arg1 if the arg is a string put a `!` at the start and end of it and if the arg is a var put a `$` at the start of it
+
 Replace `[op]` with the operator you want to use. You can use `< > == != <= >=`
+
 Replace `[outcmdputiftrue]` with the output command you want to be run if the result is true. Keep the `|` it is very important!
+
 Replace `[outcmdputiffalse]` with the output command you want to be run if the result is true. Keep the `|` it is very important!
+
+
+## Exit
+This command will quit you app
+```
+EXIT
+```
+
+## Import
+This command will import and run code from a different file.
+
+**file1.luc**
+```
+IMPORT file2.luc
+PRINTVAR myvar
+```
+**file2.luc**
+```
+SET myvar = Hello World!
+```
+Here is a template for the import command
+```
+IMPORT [path]
+```
+Replace [path] with the path of the file you want to import include the file extension.
+
+If you have a file called `myfile.luc` in a folder called `myfolder` you can import the file like this
+```
+IMPORT myfolder/myfile.luc
+```
 
 # Shell Command Options
 ## Interpret
